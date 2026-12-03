@@ -1,0 +1,15 @@
+{
+  "name": "is-prime-lab",
+  "version": "1.0.0",
+  "description": "Check whether a number is prime in CommonJS Node.js.",
+  "keywords": [
+    "prime",
+    "math",
+    "commonjs",
+    "number"
+  ],
+  "license": "MIT",
+  "author": "Heng Tramit",
+  "type": "commonjs",
+  "main": "index.js"
+}
